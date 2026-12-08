@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>
-var APP_VERSION = 24;
+var APP_VERSION = 23;
 try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}
 // Yangilangan versiya telefonda saqlangan bo‘lsa, shuni ishga tushiradi
 (function(){try{
@@ -607,98 +607,6 @@ function VQ(w){
     H('5. Suhbat'),D('Was hast du gestern gemacht?=Kecha nima qilding?;Ich habe gearbeitet.=Ishladim.;Hast du gegessen?=Ovqatlandingmi?;Nein, noch nicht.=Yo‘q, hali emas.')],
     [['Du ___ ein Buch gelesen.','hast','hat','habe'],['einkaufen → ___','eingekauft','geeinkauft','einkauft'],['besuchen → ___','besucht','gebesucht','besuchen gehabt'],['kochen → ___','gekocht','gekochen','kochte ge'],['Was hast du gestern ___?','gemacht','machen','macht']],
     "gespielt|o‘ynadi|geshpilt,gekocht|pishirdi|gekoxt,getrunken|ichdi|getrunken,gearbeitet|ishladi|gearbaytet,gekauft|sotib oldi|gekauft,eingekauft|xarid qildi|ayngekauft,besucht|tashrif buyurdi|bezuxt,verstanden|tushundi|fershtanden,studiert|o‘qidi (oliygohda)|shtudirt,gestern|kecha|gestern,noch nicht|hali emas|nox nixt,haben|ega bo‘lmoq|xaben,das Buch|kitob|das bux,die Suppe|sho‘rva|di zupe,der Tee|choy|der te");
-  // ===== 25–29-darslar: kengaytirilgan ma’ruza + o‘zbekcha o‘qilishi =====
-  function H2(x){return ['h2',x]}
-  function Rd(r){return ' <span class="c2"><i>['+r+']</i></span>'}
-  function R(s){return s.split(';').map(function(p){var a=p.split('=');return '<b>'+a[0]+'</b>'+Rd(a[2])+' — '+a[1]}).join('<br>')}
-  function DR(s){return P(R(s))}
-  function TR(h,s){return T(h,s.split(';').map(function(p){var a=p.split('=');return ['<b>'+a[0]+'</b>',Rd(a[2]).trim(),a[1]]}))}
-  function TQ(s){return T(['Oddiy','Qiyosiy (-er)','Orttirma','Ma’nosi'],s.split(';').map(function(p){var a=p.split('|');return ['<b>'+a[0]+'</b>'+Rd(a[1]),'<b>'+a[2]+'</b>'+Rd(a[3]),'<b>'+a[4]+'</b>'+Rd(a[5]),a[6]]}))}
-  function AB(s){return P(s.split(';').map(function(p){var a=p.split('=');return '<b>'+a[0]+'</b>'+Rd(a[1])}).join(' · '))}
-  function B(w,r){return '<b>'+w+'</b>'+Rd(r)}
-  more(25,[
-    H('1. Bu darsda nimani o‘rganasiz?'),P('Kecha qayerga borganingiz va nima bo‘lganini aytishni: <b>sein + Partizip II</b> hamda <b>war / hatte</b>.'),
-    H('2. Qachon haben, qachon sein?'),
-    P('<b>sein</b> bilan: 1) joy o‘zgarsa (gehen, fahren, fliegen); 2) holat o‘zgarsa (aufstehen, einschlafen, werden); 3) doim: <b>sein, bleiben, passieren</b>.<br>Qolgan fe’llarning ko‘pchiligi (arbeiten, lernen, kaufen, essen...) — <b>haben</b> bilan.'),
-    TR(['Fe’l','O‘qilishi','Ma’nosi'],'gehen — ist gegangen=bormoq (yurib)=gen — ist gegangen;kommen — ist gekommen=kelmoq=komen — ist gekomen;fahren — ist gefahren=transportda bormoq=faren — ist gefaren;fliegen — ist geflogen=uchmoq=fligen — ist geflogen;laufen — ist gelaufen=yugurmoq=laufen — ist gelaufen;aufstehen — ist aufgestanden=o‘rindan turmoq=aufshteen — ist aufgeshtanden;einschlafen — ist eingeschlafen=uxlab qolmoq=aynshlafen — ist ayngeshlafen;bleiben — ist geblieben=qolmoq=blayben — ist gebliben;sein — ist gewesen=bo‘lmoq=zayn — ist gevezen;werden — ist geworden=bo‘lib qolmoq=verden — ist gevorden;passieren — ist passiert=sodir bo‘lmoq=pasiren — ist pasirt'),
-    N('<b>Qiyoslang:</b> Ich <b>habe</b> Fußball gespielt (haben: harakat joyni o‘zgartirmaydi). Ich <b>bin</b> ins Stadion gefahren (sein: joy o‘zgardi). Gapda <b>sein</b> 2-o‘rinda, <b>Partizip II</b> eng oxirida turadi.'),
-    H('3. war va hatte — “edi, bor edi”'),
-    T(['Olmosh','sein → war','haben → hatte'],[['ich','<b>war</b>'+Rd('var'),'<b>hatte</b>'+Rd('xate')],['du','<b>warst</b>'+Rd('varst'),'<b>hattest</b>'+Rd('xatest')],['er / sie / es','<b>war</b>'+Rd('var'),'<b>hatte</b>'+Rd('xate')],['wir','<b>waren</b>'+Rd('varen'),'<b>hatten</b>'+Rd('xaten')],['ihr','<b>wart</b>'+Rd('vart'),'<b>hattet</b>'+Rd('xatet')],['sie / Sie','<b>waren</b>'+Rd('varen'),'<b>hatten</b>'+Rd('xaten')]]),
-    N('<b>ich</b> va <b>er/sie/es</b> bir xil: ich war, er war. Og‘zaki nutqda ham <b>sein</b> va <b>haben</b> uchun odatda shu shakl ishlatiladi: <b>Ich war krank.</b> (Ich bin krank gewesen dan tabiiyroq).'),
-    H('4. Misol gaplar'),
-    DR('Ich bin gestern nach Berlin gefahren.=Kecha Berlinga bordim.=ix’ bin gestern nax berlin gefaren;Er ist um sieben Uhr aufgestanden.=U soat yettida turdi.=er ist um ziben ur aufgeshtanden;Wir sind nach Hause gegangen.=Biz uyga ketdik.=vir zint nax xauze gegangen;Sie ist in Deutschland geblieben.=U Germaniyada qoldi.=zi ist in doychlant gebliben;Gestern war ich zu Hause.=Kecha uyda edim.=gestern var ix’ tsu xauze;Wo warst du gestern?=Kecha qayerda eding?=vo varst du gestern;Ich hatte keine Zeit.=Vaqtim yo‘q edi.=ix’ xate kayne tsayt;Am Wochenende waren wir im Park.=Dam olishda parkda edik.=am voxenende varen vir im park;Wie war das Wetter?=Ob-havo qanday edi?=vi var das veter;Es war sehr schön.=Juda yaxshi edi.=es var zer shön'),
-    H('5. Eng ko‘p uchraydigan xatolar'),
-    T(['Xato ✗','To‘g‘ri ✓','Sababi'],[['Ich habe gegangen.','<b>Ich bin gegangen.</b>','gehen — joy o‘zgaradi → sein'],['Ich bin gearbeitet.','<b>Ich habe gearbeitet.</b>','arbeiten → haben'],['Er ist geschlafen.','<b>Er hat geschlafen.</b>','schlafen → haben (einschlafen → sein)'],['Ich bin gewesen krank.','<b>Ich bin krank gewesen.</b>','Partizip II oxirida']]),
-    N('<b>Maslahat:</b> yangi harakat fe’lini lug‘atga <b>ist gegangen</b> yoki <b>hat gelernt</b> deb, yordamchi fe’li bilan yozib oling.')],
-    [['Er ___ nach Hause gegangen.','ist','hat','bin'],['Ich ___ gestern müde.','war','bin','hatte'],['Wo ___ du gestern?','warst','war','waren'],['aufstehen → ___','aufgestanden','gaufgestanden','aufgestehen'],['Ihr ___ im Kino.','wart','waren','war'],['bleiben → ___','geblieben','gebleibt','gebliebt'],['Ich ___ früher einen Hund. (bor edi)','hatte','hattest','hatten'],['Sie ___ gearbeitet.','hat','ist','war']],
-    "warst|eding|varst,waren|edik / edilar|varen,wart|edingizlar|vart,hattest|bor eding|xatest,hatten|bor edik|xaten,hattet|bor edingizlar|xatet,die Woche|hafta|di voxe,das Wochenende|dam olish kunlari|das voxenende,letzte Woche|o‘tgan hafta|letste voxe,bleiben|qolmoq|blayben,passieren|sodir bo‘lmoq|pasiren,werden|bo‘lmoq (aylanmoq)|verden");
-  more(26,[
-    H('1. Bu darsda nimani o‘rganasiz?'),P('Ikki narsani solishtirish (<b>kattaroq, tezroq</b>) va eng yaxshisini aytish (<b>eng katta, eng tez</b>).'),
-    H('2. Uch daraja'),P('<b>Oddiy</b> (klein) → <b>qiyosiy</b>: oxiriga <b>-er</b> (kleiner) → <b>orttirma</b>: <b>am + -sten</b> (am kleinsten).'),
-    TQ('schnell|shnel|schneller|shneler|am schnellsten|am shnelsten|tez;klein|klayn|kleiner|klayner|am kleinsten|am klaynsten|kichik;billig|bilix’|billiger|biliger|am billigsten|am biligsten|arzon;groß|gros|größer|gröser|am größten|am grösten|katta;alt|alt|älter|elter|am ältesten|am eltesten|keksa / eski;jung|yung|jünger|yunger|am jüngsten|am yungsten|yosh;lang|lang|länger|lenger|am längsten|am lengsten|uzun;kurz|kurts|kürzer|kyurtser|am kürzesten|am kyurtsesten|qisqa;warm|varm|wärmer|vermer|am wärmsten|am vermsten|iliq;kalt|kalt|kälter|kelter|am kältesten|am keltesten|sovuq'),
-    N('<b>Qoidalar:</b> 1) bir bo‘g‘inli <b>a, o, u</b> ko‘pincha <b>ä, ö, ü</b> bo‘ladi (alt → älter). 2) <b>-d, -t, -s, -ß, -z</b> bilan tugasa orttirmada <b>-esten</b> (am ältesten, am kürzesten). 3) <b>teuer → teurer</b>, <b>dunkel → dunkler</b> (e tushadi).'),
-    H('3. Notekis shakllar — yodlang!'),
-    TQ('gut|gut|besser|beser|am besten|am besten|yaxshi;viel|fil|mehr|mer|am meisten|am maysten|ko‘p;gern|gern|lieber|liber|am liebsten|am lipsten|xush ko‘rib;hoch|xox|höher|xöer|am höchsten|am xöx’sten|baland;nah|na|näher|neer|am nächsten|am nex’sten|yaqin'),
-    H('4. Solishtirish: als va wie'),
-    TR(['Qolip','Ma’nosi','O‘qilishi'],'qiyosiy + als=...dan ko‘ra (farq bor)=als;so + oddiy + wie=...dek (tengdosh)=zo ... vi;nicht so + oddiy + wie=...dek emas=nix’t zo ... vi'),
-    DR('Ali ist größer als Vali.=Ali Validan baland.=ali ist gröser als vali;Mein Bruder ist so alt wie ich.=Akam men bilan tengdosh.=mayn bruder ist zo alt vi ix’;Der Zug ist schneller als der Bus.=Poyezd avtobusdan tezroq.=der tsuk ist shneler als der bus;Taschkent ist wärmer als Berlin.=Toshkent Berlindan iliqroq.=tashkent ist vermer als berlin;Ich esse lieber Reis als Brot.=Nondan ko‘ra guruchni afzal ko‘raman.=ix’ ese liber rays als brot;Das ist nicht so teuer wie das.=Bu u qadar qimmat emas.=das ist nix’t zo toyer vi das'),
-    H('5. Orttirma daraja: ikki usul'),
-    DR('Er läuft am schnellsten.=U eng tez yuguradi.=er loyft am shnelsten;Das ist der schnellste Zug.=Bu eng tez poyezd.=das ist der shnelste tsuk;Das ist die schönste Stadt.=Bu eng chiroyli shahar.=das ist di shönste shtat;Wer ist am besten?=Kim eng yaxshi?=ver ist am besten'),
-    N('Fe’ldan keyin: <b>am + -sten</b>. Ot oldida: <b>der / die / das + -ste</b> + ot.'),
-    H('6. Xatolar'),
-    T(['Xato ✗','To‘g‘ri ✓'],[['Er ist größer wie ich.','<b>Er ist größer als ich.</b>'],['mehr groß','<b>größer</b> (mehr + sifat yo‘q)'],['Er ist so größer wie ich.','<b>Er ist so groß wie ich.</b>'],['am gutesten','<b>am besten</b>']])],
-    [['teuer → ___','teurer','teuerer','mehr teuer'],['alt → am ___','ältesten','altesten','ältsten'],['Der Zug ist ___ als der Bus.','schneller','schnellere','am schnellsten'],['Ich bin so alt ___ du.','wie','als','denn'],['hoch → ___','höher','hocher','mehr hoch'],['Das ist ___ Haus. (eng chiroyli)','das schönste','das schöner','am schönste'],['Er ist ___ als ich. (yoshi kattaroq)','älter','alter','am ältesten']],
-    "hoch|baland|xox,nah|yaqin|na,teuer|qimmat|toyer,billig|arzon|bilix’,jung|yosh|yung,kurz|qisqa|kurts,der Zug|poyezd|der tsuk,das Haus|uy|das xaus");
-  more(27,[
-    H('1. Bu darsda nimani o‘rganasiz?'),P('Gaplarni bog‘lash: oddiy bog‘lovchilar (so‘z tartibi o‘zgarmaydi) va <b>weil, dass, wenn</b> (fe’l oxirga ketadi).'),
-    H('2. Besh asosiy bog‘lovchi'),P('<b>und, aber, oder, denn, sondern</b> — gap tartibiga ta’sir qilmaydi: ular “nol o‘rin”da turadi, keyin odatdagi gap (fe’l 2-o‘rinda).'),
-    TR(['Bog‘lovchi','Ma’nosi','O‘qilishi'],'und=va=unt;aber=lekin=aber;oder=yoki=oda;denn=chunki=den;sondern=balki (inkordan keyin)=zondern'),
-    DR('Ich lerne Deutsch, und mein Bruder lernt Englisch.=Men nemis tilini, akam ingliz tilini o‘rganadi.=ix’ lerne doych, unt mayn bruder lernt english;Er ist müde, aber er arbeitet.=U charchagan, lekin ishlayapti.=er ist müde, aber er arbayet;Möchtest du Tee oder Kaffee?=Choy xohlaysanmi yoki qahva?=möx’test du te oda kafe;Ich bleibe zu Hause, denn ich bin krank.=Uyda qolaman, chunki kasalman.=ix’ blayb tsu xauze, den ix’ bin krank;Das ist kein Tee, sondern Kaffee.=Bu choy emas, balki qahva.=das ist kayn te, zondern kafe'),
-    N('<b>aber ≠ sondern:</b> avval inkor bo‘lsa va keyin to‘g‘risi aytilsa — <b>sondern</b> (nicht A, sondern B). Boshqa hollarda — <b>aber</b>.'),
-    H('3. weil, dass, wenn: fe’l OXIRGA ketadi'),
-    TR(['Misol','Ma’nosi','O‘qilishi'],'Ich bleibe hier, weil ich müde bin.=Shu yerda qolaman, chunki charchaganman.=ix’ blayb hir, vayl ix’ müde bin;Ich weiß, dass er kommt.=Uning kelishini bilaman.=ix’ vays, das er komt;Wenn es regnet, bleibe ich zu Hause.=Yomg‘ir yog‘sa, uyda qolaman.=ven es regnet, blayb ix’ tsu xauze;Ich hoffe, dass du kommst.=Kelasan degan umiddaman.=ix’ xofe, das du komst'),
-    N('<b>denn</b> va <b>weil</b> bir xil ma’no beradi, lekin: <b>..., denn ich bin müde</b> (tartib odatdagi) — <b>..., weil ich müde bin</b> (fe’l oxirda). <b>wenn</b> bilan boshlangan gapdan keyin ikkinchi qismda fe’l birinchi keladi: <b>Wenn es regnet, bleibe ich...</b>'),
-    H('4. deshalb, darum, trotzdem'),
-    DR('Es regnet. Deshalb bleibe ich zu Hause.=Yomg‘ir yog‘yapti. Shuning uchun uyda qolaman.=es regnet. deshalp blayb ix’ tsu xauze;Er ist krank. Trotzdem arbeitet er.=U kasal. Shunga qaramay ishlayapti.=er ist krank. trotsdem arbayet er;Ich habe Zeit. Außerdem habe ich Geld.=Vaqtim bor. Bundan tashqari pulim ham bor.=ix’ xabe tsayt. auserdem xabe ix’ gelt'),
-    N('Bu so‘zlar gap boshida tursa, fe’l baribir <b>2-o‘rinda</b>, ega undan keyin: <b>Deshalb bleibe ich</b> (Deshalb ich bleibe emas).'),
-    H('5. Xatolar'),
-    T(['Xato ✗','To‘g‘ri ✓'],[['Ich bleibe, weil ich bin krank.','<b>..., weil ich krank bin.</b>'],['Deshalb ich bleibe.','<b>Deshalb bleibe ich.</b>'],['Das ist nicht Tee, aber Kaffee.','<b>..., sondern Kaffee.</b>']])],
-    [['Ich bleibe hier, ___ ich krank bin.','weil','denn','und'],['Ich bleibe hier, ___ ich bin krank.','denn','weil','dass'],['Das ist kein Tee, ___ Kaffee.','sondern','aber','oder'],['Ich weiß, ___ er kommt.','dass','denn','und'],['Es regnet. ___ bleibe ich zu Hause.','Deshalb','Weil','Denn'],['___ es regnet, bleibe ich hier.','Wenn','Und','Aber'],['weil-gapda fe’l qayerda?','oxirida','2-o‘rinda','1-o‘rinda']],
-    "krank|kasal|krank,müde|charchagan|müde,der Kaffee|qahva|der kafe,der Hauptsatz|bosh gap|der xauptzats,der Nebensatz|ergash gap|der nebenzats,hoffen|umid qilmoq|xofen,das Geld|pul|das gelt");
-  more(28,[
-    H('1. Bu darsda nimani o‘rganasiz?'),P('Telefonda gaplashish, SMS yozish va rasmiy hamda do‘stona xat-e-mail tuzish.'),
-    H('2. Telefonda'),
-    DR('Hallo, hier spricht Ali Karimov.=Allo, Ali Karimov gapirmoqda.=halo, xir shprix’t ali karimov;Kann ich bitte Herrn Müller sprechen?=Janob Myullerni so‘rasam bo‘ladimi?=kan ix’ bite xern müler shprex’en;Einen Moment, bitte.=Bir daqiqa, iltimos.=aynen moment, bite;Er ist leider nicht da.=U afsuski yo‘q.=er ist layda nix’t da;Kann ich eine Nachricht hinterlassen?=Xabar qoldirsam bo‘ladimi?=kan ix’ ayne naxrix’t xinterlasen;Können Sie bitte langsamer sprechen?=Sekinroq gapira olasizmi?=könen zi bite langzamer shprex’en;Ich habe Sie nicht verstanden.=Sizni tushunmadim.=ix’ xabe zi nix’t fershtanden;Ich rufe später noch einmal an.=Keyinroq yana qo‘ng‘iroq qilaman.=ix’ rufe shpeter nox aynmal an;Auf Wiederhören!=Xayr! (telefonda)=auf viderxören'),
-    N('<b>anrufen</b> — ajraladigan fe’l: <b>Ich rufe dich an.</b> <span class="c2"><i>[ix’ rufe dix’ an]</i></span> — Senga qo‘ng‘iroq qilaman. <b>Rufst du mich an?</b> <span class="c2"><i>[rufst du mix’ an]</i></span>'),
-    H('3. SMS va qisqa xabarlar'),
-    DR('Wann treffen wir uns?=Qachon uchrashamiz?=van trefen vir uns;Bin gleich da.=Hozir yetib boraman.=bin glayx’ da;Ich komme zehn Minuten später.=O‘n daqiqa kechikaman.=ix’ kome tsen minuten shpeter;Danke und bis bald!=Rahmat, tez orada ko‘rishamiz!=danke unt bis balt;LG = Liebe Grüße=Salom bilan (qisqartma)=el-ge — libe grüse'),
-    H('4. Xat va e-mail tuzilishi'),
-    P('Tartib: <b>Betreff</b> (mavzu) → <b>Anrede</b> (murojaat) → matn → <b>Gruß</b> (xayrlashuv) → <b>Name</b>.'),
-    T(['','Rasmiy','Do‘stona'],[['Murojaat','<b>Sehr geehrte Frau Weber,</b>'+Rd('zer geerte frau veber')+'<br><b>Sehr geehrter Herr Müller,</b>'+Rd('zer geerter xer müler'),'<b>Liebe Anna,</b>'+Rd('libe ana')+'<br><b>Lieber Tom,</b>'+Rd('liber tom')],['Tugatish','<b>Mit freundlichen Grüßen</b>'+Rd('mit froyntlix’en grüsen'),'<b>Viele Grüße</b>'+Rd('file grüse')+'<br><b>Bis bald!</b>'+Rd('bis balt')]]),
-    N('Murojaatdan keyin <b>vergul</b> qo‘yiladi va keyingi gap <b>kichik harf</b> bilan boshlanadi. Erkakka — <b>Lieber</b>, ayolga — <b>Liebe</b>.'),
-    H2('Rasmiy e-mail namunasi'),
-    N('<b>Betreff:</b> Anfrage zum Deutschkurs<br><b>Sehr geehrte Frau Weber,</b><br>ich möchte mich für den Deutschkurs anmelden. Können Sie mir bitte weitere Informationen schicken?<br>Vielen Dank im Voraus.<br><b>Mit freundlichen Grüßen</b><br>Ali Karimov'),
-    DR('Ich möchte mich für den Kurs anmelden.=Kursga yozilmoqchiman.=ix’ möx’te mix’ für den kurs anmelden;Können Sie mir Informationen schicken?=Menga ma’lumot yubora olasizmi?=könen zi mir informatsionen shiken;Im Anhang finden Sie meinen Lebenslauf.=Ilovada tarjimayi holimni topasiz.=im anxang finden zi maynen lebenslauf;Vielen Dank im Voraus.=Oldindan katta rahmat.=filen dank im foraus;Ich freue mich auf Ihre Antwort.=Javobingizni kutib qolaman.=ix’ froye mix’ auf ire antvort')],
-    [['„Kann ich eine Nachricht hinterlassen?“','Xabar qoldirsam bo‘ladimi?','Qayta qo‘ng‘iroq qilamanmi?','Raqamingiz nima?'],['Ich ___ dich später an.','rufe','anrufe','rufen'],['Hurmatli janob Myuller','Sehr geehrter Herr Müller','Sehr geehrte Herr Müller','Liebe Herr Müller'],['„Betreff“','xat mavzusi','imzo','ilova'],['„Einen Moment, bitte.“','Bir daqiqa, iltimos.','Xayr.','Rahmat.'],['Do‘st (ayol, Anna) ga xat boshi','Liebe Anna','Lieber Anna','Sehr geehrte Anna'],['„LG“','Liebe Grüße','Lange Gespräche','Letzte Grüße']],
-    "der Moment|lahza|der moment,hinterlassen|qoldirmoq|xinterlasen,anmelden|ro‘yxatdan o‘tmoq|anmelden,anrufen|qo‘ng‘iroq qilmoq|anrufen,vielen Dank|katta rahmat|filen dank,im Voraus|oldindan|im foraus,leider|afsuski|layda,der Lebenslauf|tarjimayi hol|der lebenslauf,die Anfrage|so‘rov|di anfrage");
-  more(29,[
-    H('1. Bu darsda nimani o‘rganasiz?'),P('Anketa (Formular) to‘ldirish, nemis alifbosini harflab aytish, maktab va imtihon haqida gapirish.'),
-    H('2. Anketa maydonlari'),
-    TR(['Nemischa','Ma’nosi','O‘qilishi'],'Vorname=ism=forname;Familienname / Nachname=familiya=familienname / naxname;Geburtsdatum=tug‘ilgan sana=geburtsdatum;Geburtsort=tug‘ilgan joy=geburtsort;Geschlecht=jins=geshlex’t;Staatsangehörigkeit=fuqarolik=shtatsangexörix’kayt;Familienstand=oilaviy holat=familienshtant;Straße / Hausnummer=ko‘cha / uy raqami=shtrase / xausnumer;Postleitzahl (PLZ)=pochta indeksi=postlaytsal;Wohnort=yashash joyi=vonort;Beruf=kasb=beruf;Unterschrift=imzo=untershrift'),
-    P('Oilaviy holat: '+B('ledig','ledix’')+' — turmush qurmagan, '+B('verheiratet','ferxayratet')+' — oilali, '+B('geschieden','geshiden')+' — ajrashgan, '+B('verwitwet','fervitvet')+' — beva.'),
-    H('3. Anketani to‘ldirish namunasi'),
-    T(['Maydon','To‘ldirilgan'],[['Vorname','Ali'],['Familienname','Karimov'],['Geburtsdatum','14.03.2001'],['Geburtsort','Taschkent'],['Staatsangehörigkeit','usbekisch'],['Familienstand','ledig'],['Wohnort','Taschkent'],['Beruf','Student']]),
-    DR('Wie ist Ihr Familienname?=Familiyangiz nima?=vi ist ir familienname;Wo sind Sie geboren?=Qayerda tug‘ilgansiz?=vo zint zi geboren;Ich bin in Taschkent geboren.=Men Toshkentda tug‘ilganman.=ix’ bin in tashkent geboren;Ich bin am vierzehnten März zweitausendeins geboren.=Men 2001-yil 14-martda tug‘ilganman.=ix’ bin am firtsenten merts tsvay-tauzent-ayns geboren;Ich bin ledig.=Men turmush qurmaganman.=ix’ bin ledix’;Ich fülle das Formular aus.=Anketani to‘ldiryapman.=ix’ füle das formular aus;Wo muss ich unterschreiben?=Qayerga imzo qo‘yishim kerak?=vo mus ix’ untershrayben'),
-    H('4. Alifbo: harflab aytish'),
-    P('Ism-familiyani aytganda harflab aytish kerak bo‘ladi: <b>Wie schreibt man das?</b> <span class="c2"><i>[vi shrayt man das]</i></span> — Buni qanday yoziladi? <b>Können Sie das buchstabieren?</b> <span class="c2"><i>[könen zi das buxshtabiren]</i></span>'),
-    AB('A=a;B=be;C=tse;D=de;E=e;F=ef;G=ge;H=ha;I=i;J=yot;K=ka;L=el;M=em;N=en;O=o;P=pe;Q=ku;R=er;S=es;T=te;U=u;V=fau;W=ve;X=iks;Y=üpsilon;Z=tset;Ä=e (cho‘ziq);Ö=ö;Ü=ü;ß=es-tset'),
-    N('<b>Misol:</b> KARIMOV = K-A-R-I-M-O-V <span class="c2"><i>[ka-a-er-i-em-o-fau]</i></span>. Ikki bir xil harf: <b>doppel-</b> (doppel-M — ikkita M).'),
-    H('5. Maktab va imtihon'),
-    TR(['Nemischa','Ma’nosi','O‘qilishi'],'die Grundschule=boshlang‘ich maktab (odatda 4 yil)=grunt-shule;das Gymnasium=gimnaziya (oliy ta’limga yo‘l)=gimnazium;das Abitur=maktabni tugatish imtihoni=abitur;die Berufsschule=kasbiy maktab=berufs-shule;die Hochschule=oliy o‘quv yurti=xox-shule'),
-    DR('Ich besuche einen Deutschkurs.=Nemis tili kursiga qatnayman.=ix’ bezuxe aynen doych-kurs;Mein Lieblingsfach ist Mathe.=Sevimli fanim — matematika.=mayn lipling-sfax ist mate;Ich habe morgen eine Prüfung.=Ertaga imtihonim bor.=ix’ xabe morgen ayne prüfung;Ich lerne für die Prüfung.=Imtihonga tayyorlanyapman.=ix’ lerne für di prüfung;Ich habe die Prüfung bestanden.=Imtihondan o‘tdim.=ix’ xabe di prüfung beshtanden;Ich bin durchgefallen.=Yiqildim.=ix’ bin durx-gefalen;Welche Note hast du?=Bahoing nechi?=velx’e note xast du'),
-    N('Germaniyada baho <b>1 — eng yaxshi</b>, <b>6 — eng yomon</b>: <b>die beste Note ist eins.</b>')],
-    [['„Geburtsdatum“','tug‘ilgan sana','tug‘ilgan joy','yashash joyi'],['„Unterschrift“','imzo','xat','manzil'],['Ich bin in Taschkent ___.','geboren','geboren worden','gebor'],['Germaniyada eng yaxshi baho','1','6','3'],['Ich habe die Prüfung ___.','bestanden','bestehen','bestehte'],['„Staatsangehörigkeit“','fuqarolik','oilaviy holat','kasb'],['„Wie schreibt man das?“','Buni qanday yoziladi?','Bu nima?','Buni kim yozdi?'],['„verheiratet“','oilali','turmush qurmagan','ajrashgan']],
-    "das Geburtsdatum|tug‘ilgan sana|das geburtsdatum,die Adresse|manzil|di adrese,die Hausnummer|uy raqami|di xausnumer,die Postleitzahl|pochta indeksi|di postlaytsal,geboren|tug‘ilgan|geboren,unterschreiben|imzo qo‘ymoq|untershrayben,ausfüllen|to‘ldirmoq|ausfylen,bestanden|o‘tdi (imtihondan)|beshtanden,durchfallen|yiqilmoq|durxfalen,die Grundschule|boshlang‘ich maktab|di gruntshule,das Gymnasium|gimnaziya|das gimnazium,das Abitur|bitiruv imtihoni|das abitur");
   // 30-dars: 1–29-darslardan aralash takrorlash
   var all=[], must=[], words=[], ex=[], seen={};
   A.slice(0,29).forEach(function(t){if(!t)return; all=all.concat(t.ex||[]); if(t.ex&&t.ex[0])ex.push(t.ex[0]);});
